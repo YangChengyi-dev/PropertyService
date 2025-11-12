@@ -1,0 +1,60 @@
+{
+  "users": {
+    "admin": "admin1",
+    "staff": "staff1",
+    "owner": "owner1"
+  },
+  "owner_profile_id": 8,
+  "property_id": 1,
+  "counts": {
+    "fees": 3,
+    "announcements": 4,
+    "visitors": 3
+  },
+  "api_verify": {
+    "fee_status": 200,
+    "fee_count": 3,
+    "announcement_status": 200,
+    "announcement_count": 4,
+    "visitor_status": 200,
+    "visitor_count": 3,
+    "samples": {
+      "fee": {
+        "amount": 200.0,
+        "billing_period": "2025-11",
+        "created_at": "2025-11-12T11:42:05.277737",
+        "description": "本月物业费",
+        "due_date": "2025-12-01",
+        "fee_type": "物业费",
+        "id": 1,
+        "is_active": true
+      },
+      "announcement": {
+        "announcement_type": "emergency",
+        "content": "今晚有强对流天气，请关闭门窗，注意安全。",
+        "created_at": "2025-11-12T11:42:05.298507",
+        "expires_at": "2025-11-14T11:42:05.296290",
+        "id": 3,
+        "is_published": true,
+        "priority": 5,
+        "published_at": "2025-11-12T11:42:05.296290",
+        "title": "紧急通知",
+        "updated_at": "2025-11-12T11:42:05.298507"
+      },
+      "visitor": {
+        "access_code": "FA1EAC11",
+        "created_at": "2025-11-12T11:54:48.337936",
+        "expected_leave_time": null,
+        "id": 3,
+        "id_card": null,
+        "location_permission": "{\"building_access\": true, \"floor_access\": [], \"room_access\": [], \"time_restriction\": {\"start_time\": \"00:00\", \"end_time\": \"23:59\"}, \"areas\": [\"lobby\", \"elevator\", \"corridor\"]}",
+        "qr_code": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAeoAAAHqAQAAAADjFjCXAAAENUlEQVR4nO2dXW6sOBBGTw1IeTRSFpClwM6usjNYShYQyTy2ROubB//g9MxTw6jT01UP3IbrI4NU+uwqlx0TB2z56wgNjjvuuOOOO+64446fi1u2Hlh78rPhaizD1WwCbOJqNq2l6XRe746/Go4kiVGSFDsBnSRtaKYTBElz2Ei/FDs1xPzU3+74o/E1y5cUwab1TfYnXk3z2sMYO0lfZgBkTTyzd8dfG7cpbGgOF9Pn0Mn+aINluBrLh2TTf9u746+B9zf3WoYIywQ26mpahu8eeBPjl53eu+OviRevCwJWsDGCjQJY38UYEXC1vUmbV37qb3f8wfhiZmYD5Bh27bEJsGntsWl9E+NXj01cUwh7au+OvxietG6XLy0DJlaAsKHlY4OsdRfTT6V79Ms7/qR4zpwAMMZ8yUkTupQgyS1LDiVd5JkTxw/iozY0BwnCRnl2Mc2rWXbC1awdek/s3fEXw6vWdZIiZEkDUkY4p4q3krTTllJ6rnWOH8VTbtg+JCmmeLVErlwtudkcNlgGYPmoo+5veHnHnw5vtC7fxqp6aV6Xh950yVqXl8Vc6xy/z/KqauySX6XwYdTGPpo2z2b2W/c6x+81VWOsq/9puZ8iadX18i/XOseP2Z452QfSlD5R0T9JW/a6GVLA61rn+AHLokWnPVWXYti5zOvI+lf8r8Ge+tsdfxT+I5pICZJ91G0zwu28LuJa5/gRKy5V53WhRhPlVrXIM19CcUv3Osfvsqx1oRYUqwpeLGPtrnU3jd3rHL/LsmiFOl+LNUu3z+tuVl/xeZ3jh6yJYauQ7dO39Isa19b/cK1z/IDtkUOa1zUuVedwc2paEnl7wOFe5/g9lurrbJxBkEbTXqzvW6pgB2CMA2J9x8Z4BYIS8eiXd/xJ8boiBiWG3ZqkXamv60oJ3o9VMtc6xw/jy8fFymhK9rDPIdecAKBP67EpeM2J44dMjaVyk5u1iVzpuRejJCX0eZ3jB3GbVjOWj0s5SSJspF3YnwN16L1Yqq8jbOR2v+HlHX86nF3mmpqTuixR6utKkV3T2LXO8bttjyb2+qamvm4ONaXi9XWOn4S3MWxTWhKpvqY2rm0q7dzrHL/bitfV85sarStLZeO+NrsXGbvXOX4YvxpjObUpneS0mJn9iZ1g7UmH7Zj15PMATu3d8ZfC695/pX+N8G2CboPw3WsxEGu3McZ3GGdoD9l56m93/FF4u/cfftbXpRG25uvqUi3B53WOn4CnACHmnbGwvtX9sOQik/Qs1GNPTuzd8RfD/2Ud9kct8diEFLsmes2J44fs1uvGWBf+Y62vK7sq9sUzz9c5fiYeLmYTnfQ5FOlLEW4kx7XT2hd3/G0v7/hT4P88gz3UwbWerlNFsC0GcK1z/G67jWHbTbF1Xle3h/nef8dPwM3/ep3jjjvuuOOOO+74/wL/GwY1bvEhI4XxAAAAAElFTkSuQmCC",
+        "status": "active",
+        "visit_purpose": "meeting",
+        "visit_time": "2025-11-12T09:00:00",
+        "visitor_name": "wer",
+        "visitor_phone": "12312312312"
+      }
+    }
+  }
+}
